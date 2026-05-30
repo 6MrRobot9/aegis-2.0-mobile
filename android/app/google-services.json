@@ -1,0 +1,40 @@
+{
+  "_INSTRUCTIONS": [
+    "REPLACE THIS FILE with your actual google-services.json from Firebase Console.",
+    "Steps:",
+    "1. Go to https://console.firebase.google.com/",
+    "2. Create or open your Firebase project.",
+    "3. Add an Android app with package name: com.example.aegis_mobile",
+    "4. Download google-services.json and replace this file.",
+    "5. Enable Firebase Authentication (Email/Password provider).",
+    "6. Enable Cloud Firestore and Firebase Storage.",
+    "7. Add Google Maps API key to android/app/src/main/AndroidManifest.xml"
+  ],
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "YOUR-FIREBASE-PROJECT-ID",
+    "storage_bucket": "YOUR-FIREBASE-PROJECT-ID.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
+        "android_client_info": {
+          "package_name": "com.example.aegis_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "REPLACE_WITH_YOUR_FIREBASE_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
